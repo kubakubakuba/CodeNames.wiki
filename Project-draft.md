@@ -8,7 +8,7 @@ The complete rules of the game can be found [here](https://czechgames.com/files/
 
 After starting the application, the user will have 2 options: _Host game_ or _Join game_.
 
-**Host game** will create a new lobby using the public IP address of the user's machine. 
+**Host game** will create a new lobby using the public IP address of the user's machine.
 
 **Join game** will require entering the IP address of an active lobby and will open the lobby page.
 
@@ -24,26 +24,40 @@ The minimum amount of players to start the game is 4.
 
 ### Game start
 
-From each team a player will be randomly chosen to become the spymaster. The rest will become field operatives. 
+From each team a player will be randomly chosen to become the spymaster. The rest will become field operatives.
 
-All players will be taken to the game room page, where a randomized board of codenames will be assembled out of a predetermined stack of cards. 
+All players will be taken to the game room page, where a randomized board of codenames will be assembled out of a predetermined stack of cards.
 
-The spymasters will gain access to the Key (see "The Key" in the rules).  The rest of the players gain access to a team-only chat. 
+The spymasters will gain access to the Key (see "The Key" in the rules). The rest of the players gain access to a team-only chat.
 
 ### Player interaction and turn course
 
 **The spymasters:** interact only trough a small terminal on their turn able to enter only one word and a card-count. This entry will be visible for all players during the duration of the current teams turn. They are unable to interact with any other elements of the game but can see the chat of their team.
 
-**The field operatives:** can interact with the chat they have access to and with the game board. 
+**The field operatives:** can interact with the chat they have access to and with the game board.
 
-Every turn a field operative from a team is granted the ability to choose cards and commit the choices in a sequential manner (meaning the choices are submitted in the way choose card1-commit card1, choose card2-commit card2). The field operatives are unable to choose and commit more cards than the amount given by their spymaster. 
+Every turn a field operative from a team is granted the ability to choose cards and commit the choices in a sequential manner (meaning the choices are submitted in the way choose card1-commit card1, choose card2-commit card2). The field operatives are unable to choose and commit more cards than the amount given by their spymaster.
 
 After every commit the chosen card will be covered with the card type correspondig to the one found on the key. The turn continues depending on which card has been chosen:
-- Current teams colored spy - the turn of the  current team continues (unless they've exhauseted the number of card determint by the spymaster).
-- Opponent teams colored spy - the turn of the  current team immediately ends.
-- Civillian - the turn of the  current team immediately ends.
-- Murderer - the game ends with the opponent team being the victor.
+
+- Current teams colored spy - the turn of the current team continues (unless they've exhauseted the number of card determint by the spymaster).
+- Opponent teams colored spy - the turn of the current team immediately ends.
+- Civillian - the turn of the current team immediately ends.
+- Assasin - the game ends with the opponent team being the victor.
 
 ### Game end
 
+The game ends after meeting one of these requirements:
+
+- One team has covered all of their cards.
+- One team has chosen the card with the assasin.
+
+After the game has ended, the game will display a message announcing the winner. 
+
 ### Saving and loading
+
+(currently uncertain)
+
+The progress of the game (including the key, word cards used, number of players participating) will be saved to a text file and will be possible to load.
+
+The save file will be present on the hosts machine and they will have an extra option to load a game in the form of a button in the lobby. After loading every player will have to choose which role they played (since this data will not be in the save file).
