@@ -14,6 +14,8 @@ After starting the application, the user will have 2 options: _Host game_ or _Jo
 
 **Lobby** will contain a list of connected players (colored accordingly to the team they've already chosen), an option to change the visible name of the user (for all to see), buttons enabling to join the red or blue teams and counts of players who already chose the respective team. The host will also have access to a button with the start_game function (for requirements to start the game see below).
 
+#### Appearance
+
 ### Game preparation
 
 In the lobby players will choose between 2 teams (red or blue), but the teams have to be balanced out (in a lobby of 4 players, it isn't possible to join a team that already contains 2 players).
@@ -52,7 +54,7 @@ The game ends after meeting one of these requirements:
 - One team has covered all of their cards.
 - One team has chosen the card with the assasin.
 
-After the game has ended, the game will display a message announcing the winner. 
+After the game has ended, the game will display a message announcing the winner.
 
 ### Saving and loading
 
