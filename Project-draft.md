@@ -16,6 +16,8 @@ After starting the application, the user will have 2 options: _Host game_ or _Jo
 
 #### Appearance
 
+![Gui_navrh](uploads/435596c9ca5764a47508cff65e7de060/Gui_navrh.png)
+
 ### Game preparation
 
 In the lobby players will choose between 2 teams (red or blue), but the teams have to be balanced out (in a lobby of 4 players, it isn't possible to join a team that already contains 2 players).
@@ -58,8 +60,6 @@ After the game has ended, the game will display a message announcing the winner.
 
 ### Saving and loading
 
-(currently uncertain)
-
-The progress of the game (including the key, word cards used, number of players participating) will be saved to a text file and will be possible to load.
+The progress of the game (including the key, word cards used, number of players participating) will be saved to a text file and will be possible to load in the lobby by the host.
 
 The save file will be present on the hosts machine and they will have an extra option to load a game in the form of a button in the lobby. After loading every player will have to choose which role they played (since this data will not be in the save file).
