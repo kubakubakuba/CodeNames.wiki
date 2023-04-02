@@ -16,7 +16,7 @@ After starting the application, the user will have 2 options: _Host game_ or _Jo
 
 #### Appearance
 
-![Gui_navrh](uploads/435596c9ca5764a47508cff65e7de060/Gui_navrh.png)
+![Gui_navrh](uploads/435596c9ca5764a47508cff65e7de060/Gui_navrh.png)Note: the Start game and Load game buttons are only available to the host of the session.
 
 ### Game preparation
 
