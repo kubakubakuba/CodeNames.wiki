@@ -18,7 +18,9 @@ After starting the application, the user will have 2 options: _Host game_ or _Jo
 
 ![Gui_navrh](uploads/3201a63e9c20e491a09459b54fab186d/Gui_navrh.png)
 
-![Gui_navrh_2](uploads/8a5374bd9e0b16fd9f58b6acde50953d/Gui_navrh_2.png)
+### ![Gui_navrh_2](uploads/8a5374bd9e0b16fd9f58b6acde50953d/Gui_navrh_2.png)Client-Server communication
+
+### Class diagram
 
 ### Game preparation
 
