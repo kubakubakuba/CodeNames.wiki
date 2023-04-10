@@ -20,6 +20,10 @@ After starting the application, the user will have 2 options: _Host game_ or _Jo
 
 ### ![Gui_navrh_2](uploads/8a5374bd9e0b16fd9f58b6acde50953d/Gui_navrh_2.png)Client-Server communication
 
+Using TCP socket, the server facilitates communication between clients directly (chat) and semi-directly (sending the prompt of a spymaster to all other player instances). The server can be local or remote. 
+
+The GameController class checks validity of moves and subsequently updates the game.
+
 ### Class diagram
 
 ### Game preparation
