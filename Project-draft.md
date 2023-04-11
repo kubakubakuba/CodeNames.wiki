@@ -30,6 +30,10 @@ Simple outline of the Client - Server communication is described below:
 
 ### Class diagram
 
+[Codenames - class diagram](uploads/f2ee2ec7e23c1fcf7985ab4cdc498f38/Codenames\_-\_class_diagram.ncp)
+
+![Codenames\_-\_class_diagram](uploads/aab0ed2ad59940ee861a7b3e21ac1e66/Codenames\_-\_class_diagram.png)(made with [Nclass](https://nclass.sourceforge.net/))
+
 ### Game preparation
 
 In the lobby players will choose between 2 teams (red or blue), but the teams have to be balanced out (in a lobby of 4 players, it isn't possible to join a team that already contains 2 players).
