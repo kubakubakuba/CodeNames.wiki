@@ -20,7 +20,7 @@ run `java -jar CodeNames.jar -type=server <-port=1515>`
 
 ### Starting the client
 
-run `java -jar CodeNames.jar`
+run `java -jar CodeNames.jar`, or double click to open it
 
 ### Hosting
 
