@@ -24,13 +24,13 @@ run `java -jar CodeNames.jar`, or double click to open it
 
 ### Hosting
 
-To host the game, you will need a public server IP adress, on which the other player can join. You can do so by running the app as a server, and than sharing your public ip adress with the other players. When hosting your local server, the IP adress in the server IP is your loopback adress (`127.0.0.1`). The port you can select yourself or let it default to `1515`.
+To host the game, you will need a public server IP adress, on which the other player can join. You can do so by running the app as a server, and than sharing your public IP adress with the other players. When hosting your local server, the IP adress in the server IP is your loopback adress (`127.0.0.1`). The port you can select yourself or let it default to `1515`.
 
-Public server will be running on vps.swpelc.eu, the info about the port is provided on http://vps.swpelc.eu/codenames
+Public server will be running on vps.swpelc.eu, the info about the running instance is provided on http://vps.swpelc.eu/codenames
 
 ### Joining
 
-You can join to hosted session by entering a server ip adress and the clicking the `join` button. It the server is not running, you will get an error box saying so. If it is running, you will get a list of active session on the server.
+You can join to hosted session by entering a server IP adress and the clicking the `join` button. If the server is not running, you will get an error box saying so. If it is running, you will get a list of active session on the server.
 
 ### Lobby
 
