@@ -1,0 +1,1 @@
+The documentation of the project can be found inside the project in the form of javadoc
