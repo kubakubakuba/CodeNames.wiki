@@ -2,9 +2,29 @@
 
 ### Starting the server
 
+When you want to start the server, you will need to run the Start class with command line arguments `-type=server` and than you can optionally select a server port with `-port=1515`. If port is not a number, it defaults to 1515.
+
+### Starting the client
+
+If you want to start the server, run the class Start, with no command line arguments.
+
+## Starting from standalone .jar file
+
+### Starting the server
+
+run `java -jar CodeNames.jar -type=server <-port=1515>`
+
+### Starting the client
+
+run `java -jar CodeNames.jar`
+
 ### Hosting
 
+To host the game, you will need a public server ip adress, on which the other player can join. You can do so by running the app as a server, and than sharing your public ip adress with the other players. When hosting your local server, the ip adress in the server ip is your loopback adress (`127.0.0.1`). The port you can select yourself or let it default to `1515`.
+
 ### Joining
+
+You can join to hosted session by entering a server ip adress and the clicking the `join` button. It the server is not running, you will get an error box saying so. If it is running, you will get a list of active session on the server.
 
 ### Lobby
 
