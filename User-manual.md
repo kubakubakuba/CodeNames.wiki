@@ -10,6 +10,10 @@ If you want to start the server, run the class Start, with no command line argum
 
 ## Starting from standalone .jar file
 
+### Building .jar
+
+The .jar file can be built by running `mvn clean package`
+
 ### Starting the server
 
 run `java -jar CodeNames.jar -type=server <-port=1515>`
@@ -20,9 +24,9 @@ run `java -jar CodeNames.jar`
 
 ### Hosting
 
-To host the game, you will need a public server ip adress, on which the other player can join. You can do so by running the app as a server, and than sharing your public ip adress with the other players. When hosting your local server, the ip adress in the server ip is your loopback adress (`127.0.0.1`). The port you can select yourself or let it default to `1515`.
+To host the game, you will need a public server IP adress, on which the other player can join. You can do so by running the app as a server, and than sharing your public ip adress with the other players. When hosting your local server, the IP adress in the server IP is your loopback adress (`127.0.0.1`). The port you can select yourself or let it default to `1515`.
 
-Public server will be running on vps.swpelc.eu, the info about the port will be provided on[ vps.swpelc.eu/codenames.](vps.swpelc.eu/codenames)
+Public server will be running on vps.swpelc.eu, the info about the port is provided on[ vps.swpelc.eu/codenames.](vps.swpelc.eu/codenames)
 
 ### Joining
 
