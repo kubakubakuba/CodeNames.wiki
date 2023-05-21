@@ -15,5 +15,4 @@ The project is split into 4 separate packages:
 4. **Server**
    * the Server class holds information about all the sessions that are currently running on it.
    * AnswerParser and CommandParser are helper classes that convert received messages (from client or from server) into objects depending on the sent keyword.
-   * Server thread acts as the main interpreter of commands sent to the server. Depending on the command and arguments received executes corresponding actions or sends exception messages back. After a successful execution broadcasts an update command to the rest of clients.
-   * 
+   * ServerThread acts as the main interpreter of commands sent to the server. Depending on the command and arguments received executes corresponding actions or sends exception messages back. After a successful execution broadcasts an update command to the rest of the clients.
