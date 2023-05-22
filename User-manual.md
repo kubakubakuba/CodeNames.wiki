@@ -1,5 +1,7 @@
 # Starting from IntelliJ
 
+**Important**: in order for maven to find the javafx library, you have to have javafx 17.0.7 downloaded in the /C: directory.
+
 ### Starting the server
 
 When you want to start the server, you will need to run the Start class with command line arguments `-type=server`, then you can optionally select a server port with `-port=1515`. If the port is not a number, it defaults to 1515.
