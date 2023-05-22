@@ -6,9 +6,11 @@
 
 When you want to start the server, you will need to run the Start class with command line arguments `-type=server`, then you can optionally select a server port with `-port=1515`. If the port is not a number, it defaults to 1515.
 
+The Logging level can be changed by adding command line argument `-Djava.util.logging.ConsoleHandler.level=SEVERE`.
+
 ### Starting the client
 
-If you want to start the server, run the class Start with no command line arguments.
+If you want to start the client, run the class Start with no command line arguments.
 
 ## Starting from standalone .jar file
 
