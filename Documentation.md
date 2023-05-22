@@ -1,4 +1,4 @@
-#### Packages
+## Packages
 
 The project is split into 4 separate packages:
 
@@ -16,3 +16,8 @@ The project is split into 4 separate packages:
    * the Server class holds information about all the sessions that are currently running on it.
    * AnswerParser and CommandParser are helper classes that convert received messages (from client or from server) into objects depending on the sent keyword.
    * ServerThread acts as the main interpreter of commands sent to the server. Depending on the command and arguments received executes corresponding actions or sends exception messages back. After a successful execution broadcasts an update command to the rest of the clients.
+
+## Used technologies
+
+* All classes in GUI implement some function of JavaFX.
+* Server and Controller classes communicate on threads on TCP ports.
