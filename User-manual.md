@@ -1,6 +1,6 @@
 # Starting from IntelliJ
 
-**Important**: in order for maven to find the javafx library, you have to have javafx 17.0.7 downloaded in the /C: directory.
+**Important**: in order for maven to find the javafx library, you have to have javafx 17.0.7 downloaded in the C: directory (or specify the path in `pom.xml`).
 
 ### Starting the server
 
