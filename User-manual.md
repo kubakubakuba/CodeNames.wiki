@@ -72,4 +72,4 @@ You can join to hosted session by entering a server IP adress and the clicking t
 
 ### Unexpected disconnecting
 
-* if someone disconnects unexpectedly, similarly to the game end, all actions are frozen except chat and save game. Only way how to continue the game is to save it and then load it in a new session.
+* if someone disconnects unexpectedly, similarly to the game end, all actions are frozen except chat and save game. The only way to continue the game is to save it and then load it in a new session.
